@@ -2,8 +2,9 @@
 // Main JavaScript file
 document.addEventListener("DOMContentLoade
 d", function () {
-console.log("Welcome to Morify!");
 // Welcome message
+console.log("Welcome to Morify!");
+// Logo click interaction
 const logo = document.querySelector(".logo");
 if (logo) {
 logo.addEventListener("click", function () {
